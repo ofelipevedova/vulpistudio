@@ -152,9 +152,10 @@ blockquote footer span{color:var(--muted);font-size:14px}
 .author small{display:block;color:var(--muted);font-size:14px}
 .dot{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#f3b4b9,#d9d9d9)}
 
-/* Footer (Poupatente-inspired card structure) */
-.footer{background:var(--dark);padding:40px 0 56px}
-.footer-card{background:#181818;border:1px solid var(--line);border-radius:16px;padding:44px 48px 32px}
+/* Footer (full-width like header, Poupatente structure inside) */
+.footer{background:#181818;border-top:1px solid var(--line);padding:56px 0 40px}
+.footer > .container{width:100%;max-width:none;padding-inline:max(var(--gutter),calc((100% - var(--container)) / 2))}
+.footer-card{background:transparent;border:0;border-radius:0;padding:0}
 .footer-card-header{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 .footer-logo-group{display:flex;align-items:center;gap:20px}
 .footer-brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:#fff}
@@ -195,7 +196,7 @@ a.contact-box--wa:hover{background:#d42232;border-color:#d42232}
   .who-grid,.intention-grid,.services-head,.blog-grid,.testimonial-grid{grid-template-columns:1fr}
   .clients-logos{justify-content:center}
   .avatar{width:100%;max-width:300px}
-  .footer-card{padding:28px 22px 24px}.footer-card-body,.footer-contact-grid{grid-template-columns:1fr}.footer-dot{display:none}
+  .footer{padding:40px 0 32px}.footer-card{padding:0}.footer-card-body,.footer-contact-grid{grid-template-columns:1fr}.footer-dot{display:none}
 }
 
 /* Entrance animations (classes added by js/reveal.js) */
