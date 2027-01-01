@@ -69,6 +69,13 @@
 
     closeBtn?.addEventListener('click', closeDrawer);
     backdrop.addEventListener('click', closeDrawer);
+    document.querySelectorAll('[data-scroll-top]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            if (window.location.hash) history.replaceState(null, '', window.location.pathname + window.location.search);
+        });
+    });
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
             if (selectWrap?.classList.contains('is-open')) {
