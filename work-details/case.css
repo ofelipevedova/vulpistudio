@@ -1272,9 +1272,10 @@ body.drawer-open{overflow:hidden}
 .select-menu li{padding:10px 12px;font-size:14px;color:rgba(255,255,255,.84);border-radius:2px;cursor:pointer;transition:background .15s,color .15s}
 .select-menu li:hover,.select-menu li:focus-visible{background:rgba(255,255,255,.07);color:#fff;outline:none}
 .select-menu li[aria-selected="true"]{background:rgba(236,43,60,.16);color:#fff}
-.form-status{font-size:14px;min-height:20px;color:#cfcfcf;margin:0}
+.form-status{font-size:14px;color:#cfcfcf;margin:-4px 0 0}
+.form-status:empty{display:none}
 .form-status.is-success{color:#4ade80}
 .form-status.is-error{color:#f87171}
-.contact-submit{width:100%;border:0;cursor:pointer;font-family:inherit}
+.contact-submit{width:100%;border:0;cursor:pointer;font-family:inherit;margin-top:-4px}
 .contact-submit:disabled{opacity:.65;cursor:wait}
 @media(max-width:600px){.drawer{padding:28px 24px 36px}.field-row{grid-template-columns:1fr}}
