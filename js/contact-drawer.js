@@ -8,7 +8,8 @@
     const statusEl = drawer?.querySelector('[data-contact-status]');
     const submitBtn = form?.querySelector('.contact-submit');
     const phoneInput = form?.querySelector('[data-phone-mask]');
-    const ENDPOINT = 'https://formsubmit.co/ajax/hello@vulpistudio.com';
+    const ENDPOINT = 'https://api.web3forms.com/submit';
+    const ACCESS_KEY = '4ec25a4d-4fee-46cb-b338-3f2711f3546e';
     if (!drawer || !backdrop || !form) return;
 
     const MSG = {
@@ -179,9 +180,17 @@
         }
 
         const data = new FormData(form);
-        data.set('_replyto', String(data.get('email') || '').trim());
-        data.set('_subject', m.subject);
-        data.set('_url', window.location.href.split('#')[0]);
+        if (String(data.get('_honey') || '').trim()) return;
+        data.delete('_honey');
+        data.delete('_template');
+        data.delete('_captcha');
+        data.delete('_replyto');
+        data.delete('_subject');
+        data.delete('_url');
+        data.set('access_key', ACCESS_KEY);
+        data.set('subject', m.subject);
+        data.set('from_name', 'Vulpi Studio');
+        data.set('page_url', window.location.href.split('#')[0]);
 
         setStatus('', m.submitting);
         if (submitBtn) submitBtn.disabled = true;
@@ -193,7 +202,8 @@
                 headers: { Accept: 'application/json' },
                 body: data
             });
-            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const payload = await res.json().catch(() => null);
+            if (!res.ok || !payload?.success) throw new Error(payload?.message || 'HTTP ' + res.status);
             form.reset();
             form.classList.remove('was-validated');
             if (selectInput && selectValueEl && selectTrigger) {
