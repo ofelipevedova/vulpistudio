@@ -162,7 +162,7 @@ blockquote footer span{color:var(--muted);font-size:14px}
   .header{grid-template-columns:auto 1fr;row-gap:12px;padding:12px 24px}
   .nav{grid-column:1 / -1;order:3;justify-content:space-between;gap:16px;padding-top:10px;border-top:1px solid var(--line);font-size:13px}
   .header-actions{gap:10px}
-  .hero-inner{flex-direction:column-reverse}.seal{width:200px;height:200px}.hero h1 .line{white-space:normal}
+  .hero-inner{flex-direction:column}.seal{display:none}.hero h1{font-size:clamp(28px,7.6vw,38px);line-height:1.12}.hero h1 .line{white-space:normal}
   .who-grid,.intention-grid,.services-head,.blog-grid,.testimonial-grid{grid-template-columns:1fr}
   .clients-logos{justify-content:center}
   .avatar{width:100%;max-width:300px}
