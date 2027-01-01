@@ -1,4 +1,4 @@
-﻿document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", () => {
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const storageKey = "vulpi-locale";
     const pageMode = document.body.dataset.page || "home";
@@ -93,8 +93,8 @@
             "contact.messagePlaceholder": "Conte sobre seu projeto, objetivos e prazo.",
             "contact.submit": "Enviar",
             "contact.submitting": "Enviando...",
-            "contact.success": "Mensagem enviada com sucesso. Vou responder em contato@vulpistudio.com.",
-            "contact.error": "Não foi possível enviar agora. Tente novamente ou escreva para contato@vulpistudio.com.",
+            "contact.success": "Mensagem enviada com sucesso. Vou responder em hello@vulpistudio.com.",
+            "contact.error": "Não foi possível enviar agora. Tente novamente ou escreva para hello@vulpistudio.com.",
             "contact.validation": "Confira os campos destacados e tente novamente.",
             "contact.mailSubject": "Contato pelo site - Vulpi Studio",
             "testimonials.label": "Depoimentos de clientes",
@@ -220,8 +220,8 @@
             "contact.messagePlaceholder": "Tell me about your project, goals, and timeline.",
             "contact.submit": "Send",
             "contact.submitting": "Sending...",
-            "contact.success": "Message sent successfully. I’ll reply from contato@vulpistudio.com.",
-            "contact.error": "We couldn’t send it right now. Try again or write to contato@vulpistudio.com.",
+            "contact.success": "Message sent successfully. I’ll reply from hello@vulpistudio.com.",
+            "contact.error": "We couldn’t send it right now. Try again or write to hello@vulpistudio.com.",
             "contact.validation": "Check the highlighted fields and try again.",
             "contact.mailSubject": "Website inquiry - Vulpi Studio",
             "testimonials.label": "Client testimonials",
@@ -615,7 +615,7 @@
     const contactForm = document.querySelector("[data-contact-form]");
     const contactStatus = document.querySelector("[data-contact-status]");
     const contactSubmitButton = contactForm?.querySelector(".contact-submit");
-    const contactEndpoint = "https://formsubmit.co/ajax/contato@vulpistudio.com";
+    const contactEndpoint = "https://formsubmit.co/ajax/hello@vulpistudio.com";
 
     const formatPhoneNumber = (value) => {
         const digits = value.replace(/\D/g, "").slice(0, 11);

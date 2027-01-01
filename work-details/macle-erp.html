@@ -59,23 +59,29 @@
   <link rel="stylesheet" href="./case.css" />
 </head>
 <body data-page="case" data-case-name="Macle ERP" data-case-heading="Mais clareza para o ERP da Macle">
-  <header class="navbar" data-reveal>
-    <a class="brand" href="../index.html#home" aria-label="Início da Vulpi Studio">
-      <img src="../images/logo.png" alt="Vulpi Studio" width="152" height="44" />
-    </a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 262 295">
+    <path d="M257.789 40.8225L222.85 138.278C222.176 140.159 222.081 142.198 222.576 144.134L257.799 281.683C259.675 289.008 253.056 295.685 245.715 293.872L7.60934 235.078C-0.0466204 233.187 -2.60416 223.593 3.09502 218.142L78.9667 145.582C81.7833 142.888 82.7784 138.804 81.5161 135.116L39.796 13.2425C37.3839 6.19642 43.2446 -0.919393 50.6223 0.0974662L249.741 27.5414C256.032 28.4085 259.932 34.8443 257.789 40.8225Z" fill="currentColor"/>
+  </symbol>
+</svg>
 
-    <nav class="nav-menu" aria-label="Navegação principal">
-      <a href="../index.html#home">Início</a>
-      <a href="../index.html#about">Sobre</a>
-      <a href="../index.html#works">Cases</a>
-      <a href="../index.html#contact">Contato</a>
-    </nav>
-  </header>
+<header class="site-header">
+  <a href="../index.html" class="site-brand" aria-label="Vulpi Studio"><svg class="site-brand-mark"><use href="#mark"/></svg></a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="../projetos.html" aria-current="page">Projetos</a>
+    <a href="../index.html#services">Serviços</a>
+    <a href="../index.html#about">Sobre</a>
+    <a href="../index.html#manifesto">Manifesto</a>
+  </nav>
+  <div class="site-header-actions">
+    <a href="#contact" class="site-btn site-btn-sm" data-open-contact><span class="btn-label"><span class="btn-text" data-text="Fale conosco">Fale conosco</span></span></a>
+  </div>
+</header>
 
   <div class="detail-topbar" data-reveal>
     <nav class="detail-breadcrumb" aria-label="Caminho de navegação">
       <ol>
-        <li><a href="../index.html#home">Início</a></li>
+        <li><a href="../index.html">Início</a></li>
         <li aria-current="page" data-case-breadcrumb>Macle ERP</li>
       </ol>
     </nav>
@@ -269,7 +275,7 @@
       <section class="case-cta section-space">
         <div class="cta-content reveal">
           <span class="cta-label">Quer desenvolver um projeto?</span>
-          <a href="../index.html#contact" class="cta-mail">contato@vulpistudio.com</a>
+          <a href="../index.html#contact" class="cta-mail">hello@vulpistudio.com</a>
         </div>
       </section>
     </article>
@@ -280,7 +286,7 @@
       <div class="footer-grid">
         <div class="footer-column">
           <h3>Email</h3>
-          <a href="mailto:contato@vulpistudio.com">contato@vulpistudio.com</a>
+          <a href="mailto:hello@vulpistudio.com">hello@vulpistudio.com</a>
         </div>
 
         <div class="footer-column">
@@ -306,5 +312,63 @@
   </footer>
 
   <script src="./site.js"></script>
+<!-- Contact Drawer -->
+<div class="drawer-backdrop" data-drawer-backdrop hidden></div>
+<aside class="drawer" id="contact-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+  <div class="drawer-head">
+    <span class="drawer-eyebrow">Contato</span>
+    <button type="button" class="drawer-close" data-close-contact aria-label="Fechar">✕</button>
+  </div>
+  <h2 id="drawer-title">Fale conosco</h2>
+  <p class="drawer-desc">Preencha o formulário e me conte o contexto do projeto, o prazo e o que você precisa resolver. Eu retorno com a próxima etapa.</p>
+  <form class="contact-form" data-contact-form autocomplete="on" novalidate>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input type="hidden" name="_subject" value="Contato pelo site - Vulpi Studio">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_replyto" value="">
+    <input type="hidden" name="_url" value="">
+    <div class="field-row">
+      <div class="field">
+        <label for="contact-name">Nome e sobrenome</label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" required placeholder="Seu nome completo">
+      </div>
+      <div class="field">
+        <label for="contact-phone">Telefone</label>
+        <input id="contact-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" required placeholder="(00) 00000-0000" data-phone-mask>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="contact-email">Email</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="voce@exemplo.com">
+      </div>
+      <div class="field">
+        <label id="contact-service-label" for="contact-service-trigger">Qual serviço</label>
+        <div class="custom-select" data-custom-select>
+          <input type="hidden" name="service" value="" required>
+          <button type="button" id="contact-service-trigger" class="select-trigger is-placeholder" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="contact-service-label contact-service-trigger">
+            <span class="select-value">Selecione um serviço</span>
+            <svg class="select-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="select-menu" role="listbox" aria-labelledby="contact-service-label" hidden>
+            <li role="option" data-value="uiux" tabindex="-1">UI/UX Design</li>
+            <li role="option" data-value="web" tabindex="-1">Desenvolvimento Web</li>
+            <li role="option" data-value="apps" tabindex="-1">Desenvolvimento de Apps</li>
+            <li role="option" data-value="product" tabindex="-1">Design de Produto</li>
+            <li role="option" data-value="other" tabindex="-1">Outro</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="field">
+      <label for="contact-message">Mensagem</label>
+      <textarea id="contact-message" name="message" rows="4" required placeholder="Conte sobre seu projeto, objetivos e prazo."></textarea>
+    </div>
+    <p class="form-status" data-contact-status role="status" aria-live="polite"></p>
+    <button type="submit" class="site-btn contact-submit"><span class="btn-label"><span class="btn-text" data-text="Enviar">Enviar</span></span></button>
+  </form>
+</aside>
+<script src="../js/contact-drawer.js"></script>
 </body>
 </html>
