@@ -80,7 +80,10 @@ const PAIRS = [
 ["Corporate website","Site institucional"],
 ["ERP for footwear stores","ERP para lojas de calçados"],
 ["Macle Website Builder","Construtor de sites Macle"],
-["Website builder","Construtor de sites"]
+["Website builder","Construtor de sites"],
+["Talk to Vulpi","Fale com a Vulpi"],
+["Navigation","Navegação"],
+["Vulpi Studio is an independent digital studio focused on turning complex challenges into clear, useful, and memorable experiences.","O Vulpi Studio é um estúdio digital independente focado em transformar desafios complexos em experiências claras, úteis e memoráveis."]
 ]
 ;
 
