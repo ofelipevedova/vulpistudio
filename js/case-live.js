@@ -1,28 +1,12 @@
-// Interactive desktop + mobile live preview mockups with viewport scaling and optional postMessage sync
+// Interactive desktop + mobile live preview mockups (native responsive iframes + optional postMessage sync)
 (() => {
     const sections = document.querySelectorAll('[data-live]');
     if (!sections.length) return;
 
     sections.forEach((section) => {
         const origin = section.dataset.liveOrigin || '';
-        const screens = [...section.querySelectorAll('[data-live-screen]')];
         const frames = [...section.querySelectorAll('[data-live-frame]')];
         const urlEl = section.querySelector('[data-live-url]');
-
-        function fitScreens() {
-            screens.forEach((screen) => {
-                const vw = parseFloat(screen.dataset.vw) || 1440;
-                const frame = screen.querySelector('iframe');
-                if (!frame) return;
-                const w = screen.clientWidth;
-                const h = screen.clientHeight;
-                if (!w || !h) return;
-                const scale = w / vw;
-                frame.style.width = vw + 'px';
-                frame.style.height = Math.ceil(h / scale) + 'px';
-                frame.style.transform = `scale(${scale})`;
-            });
-        }
 
         function loadFrames() {
             frames.forEach((frame) => {
@@ -32,21 +16,13 @@
             });
         }
 
-        if ('ResizeObserver' in window) {
-            const ro = new ResizeObserver(fitScreens);
-            screens.forEach((s) => ro.observe(s));
-        } else {
-            window.addEventListener('resize', fitScreens);
-        }
-        fitScreens();
-
         if ('IntersectionObserver' in window) {
             const io = new IntersectionObserver((entries) => {
                 if (entries.some((e) => e.isIntersecting)) {
                     loadFrames();
                     io.disconnect();
                 }
-            }, { rootMargin: '200px 0px' });
+            }, { rootMargin: '250px 0px' });
             io.observe(section);
         } else {
             loadFrames();
