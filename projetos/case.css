@@ -1279,3 +1279,41 @@ body.drawer-open{overflow:hidden}
 .contact-submit{width:100%;border:0;cursor:pointer;font-family:inherit;margin-top:-4px}
 .contact-submit:disabled{opacity:.65;cursor:wait}
 @media(max-width:600px){.drawer{padding:28px 24px 36px}.field-row{grid-template-columns:1fr}}
+
+
+/* ==================== NEW SITE FOOTER (MATCHES HOME) ==================== */
+.site-footer{background:#f4f4f4;padding:24px;font-family:"Space Grotesk",sans-serif}
+.site-footer *{box-sizing:border-box}
+.site-footer a{text-decoration:none}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer .footer-card{background:#fff;color:#1a1a1a;border-radius:18px;padding:48px 0 36px}
+.site-footer .footer-inner-wrap{width:min(1216px,100% - 224px);margin-inline:auto}
+.site-footer .footer-card-header{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.site-footer .footer-logo-group{display:flex;align-items:center;gap:14px}
+.site-footer .footer-brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:#1a1a1a}
+.site-footer .footer-brand .site-brand-mark{width:22px;height:25px}
+.site-footer .back-to-top{display:inline-flex;align-items:center;gap:12px;font-size:14px;font-weight:500;color:#1a1a1a;transition:opacity .2s}
+.site-footer .back-to-top:hover{opacity:.8}
+.site-footer .arrow-box{width:38px;height:38px;border-radius:8px;background:#ec2b3c;color:#fff;display:grid;place-items:center;transition:transform .25s,filter .2s}
+.site-footer .arrow-box svg{width:16px;height:16px}
+.site-footer .back-to-top:hover .arrow-box{transform:translateY(-2px);filter:brightness(1.08)}
+.site-footer .footer-divider{border:0;border-top:1px solid #e5e5e5;margin:28px 0 36px}
+.site-footer .footer-divider--bottom{margin:36px 0 24px}
+.site-footer .footer-card-body{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:start;margin-bottom:40px}
+.site-footer .footer-desc{font-size:15px;line-height:1.65;color:#555;max-width:480px;margin:0}
+.site-footer .footer-menu-title,.site-footer .footer-contact-title{font-size:15px;font-weight:700;color:#1a1a1a;margin:0 0 14px}
+.site-footer .footer-links{display:flex;flex-wrap:wrap;gap:12px 24px}
+.site-footer .footer-links a{font-size:15px;color:#555;transition:color .2s}
+.site-footer .footer-links a:hover{color:#ec2b3c}
+.site-footer .footer-contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.site-footer .contact-box{display:grid;gap:6px;padding:18px 22px;border-radius:10px;background:#fff;border:1px solid #e2e2e2;transition:border-color .2s,box-shadow .2s}
+.site-footer a.contact-box:hover{border-color:#ec2b3c;box-shadow:0 6px 18px -10px rgba(236,43,60,.35)}
+.site-footer .contact-box-label{font-size:13px;font-weight:600;color:#1a1a1a}
+.site-footer .contact-box-value{font-size:15px;color:#666;word-break:break-word}
+.site-footer .footer-card-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:13px;color:#777}
+.site-footer .footer-card-bottom p{margin:0}
+.site-footer .footer-socials-text{display:flex;gap:20px}
+.site-footer .footer-socials-text a{color:#555;font-weight:500;transition:color .2s}
+.site-footer .footer-socials-text a:hover{color:#ec2b3c}
+@media(max-width:1200px){.site-footer .footer-inner-wrap{width:calc(100% - 112px)}}
+@media(max-width:860px){.site-footer{padding:14px}.site-footer .footer-card{padding:32px 0 24px}.site-footer .footer-inner-wrap{width:calc(100% - 48px)}.site-footer .footer-card-body,.site-footer .footer-contact-grid{grid-template-columns:1fr}}
