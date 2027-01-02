@@ -83,7 +83,7 @@ const PAIRS = [
 ["Website builder","Construtor de sites"],
 ["Talk to Vulpi","Fale com a Vulpi"],
 ["Navigation","Navegação"],
-["© 2026 VulpiStudio. All rights reserved.","© 2026 VulpiStudio. Todos os direitos reservados."],
+["© 2027 VulpiStudio. All rights reserved.","© 2027 VulpiStudio. Todos os direitos reservados."],
 ["Vulpi Studio is an independent digital studio focused on turning complex challenges into clear, useful, and memorable experiences.","O Vulpi Studio é um estúdio digital independente focado em transformar desafios complexos em experiências claras, úteis e memoráveis."]
 ]
 ;
