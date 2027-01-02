@@ -84,7 +84,49 @@ const PAIRS = [
 ["Talk to Vulpi","Fale com a Vulpi"],
 ["Navigation","Navegação"],
 ["© 2027 VulpiStudio. All rights reserved.","© 2027 VulpiStudio. Todos os direitos reservados."],
-["Vulpi Studio is an independent digital studio focused on turning complex challenges into clear, useful, and memorable experiences.","O Vulpi Studio é um estúdio digital independente focado em transformar desafios complexos em experiências claras, úteis e memoráveis."]
+["Vulpi Studio is an independent digital studio focused on turning complex challenges into clear, useful, and memorable experiences.","O Vulpi Studio é um estúdio digital independente focado em transformar desafios complexos em experiências claras, úteis e memoráveis."],
+["Home","Início"],
+["Client","Cliente"],
+["Year","Ano"],
+["Type","Tipo"],
+["The context","O contexto"],
+["The challenge","O desafio"],
+["The Vulpi strategy","A estratégia Vulpi"],
+["UX/UI & Development execution","A execução de UX/UI & Desenvolvimento"],
+["The result","O resultado"],
+["The real value","O valor real"],
+["The scenario","O cenário"],
+["What VulpiStudio needed to solve","O que o VulpiStudio precisava resolver"],
+["Solution hypothesis","Hipótese de solução"],
+["How we implemented the solution","Como implementamos a solução"],
+["And these were the results","E esses foram os resultados"],
+["Want to build a project?","Quer desenvolver um projeto?"],
+["UX/UI Design / Web Development","UX/UI Design / Desenvolvimento Web"],
+["More clarity for Macle ERP","Mais clareza para o ERP da Macle"],
+["Simplifying website creation","Simplificando a criação de sites"],
+["MS Solutions is a market pioneer, operating since 2016 as a Brazilian HRTech dedicated to online psychological assessment for corporate HR.","A MS Solutions é pioneira no mercado, atuando desde 2016 como uma HRTech brasileira dedicada à avaliação psicológica online para o RH corporativo."],
+["Our job was to translate a robust operation, with patented algorithms, AI, and integrations with major players like Gupy and SAP, into a digital presence that spoke the language of those who need to decide fast.","Nosso trabalho foi traduzir uma operação robusta, com algoritmos patenteados, IA e integrações com grandes players como Gupy e SAP, em uma presença digital que falasse a língua de quem precisa decidir rápido."],
+["Despite robust technology and integrations with major players like Gupy and SAP, the company's digital communication no longer reflected its moment and strategy. The site was anchored in clinical, technical language focused too much on test features instead of customer pain points.","Apesar da tecnologia robusta e das integrações com grandes players como Gupy e SAP, a comunicação digital da empresa já não refletia o seu momento e a sua estratégia. O site estava ancorado em uma linguagem clínica e técnica, focada demais nas características dos testes em vez da dor do cliente."],
+["Reposition MS Solutions in the digital environment, transforming an interface with a traditional clinic feel into a true conversion-focused HRTech platform. We needed to create a website that spoke directly to HR managers and made a complex portfolio of psychological assessments easy to understand.","Reposicionar a MS Solutions no ambiente digital, transformando uma interface com aspecto de clínica tradicional em uma verdadeira plataforma HRTech focada em conversão. Precisávamos criar um site que conversasse diretamente com o gestor de RH e facilitasse a compreensão de um portfólio complexo de avaliações psicológicas."],
+["The experience needed to simplify topics such as NR-1 compliance, behavioral profiles, and lifecycle management solutions, highlighting the business's main differentiator: agility and clarity in decision-making.","A experiência precisava simplificar temas como adequação à NR-1, perfis comportamentais e soluções de gestão do ciclo de vida, destacando o principal diferencial do negócio: agilidade e clareza na tomada de decisão."],
+["At Vulpi Studio, we believe every pixel is intentional. Web design goes beyond aesthetics: it must connect structure, content, and technology to business goals. For MS, our first step was deeply understanding the company's DNA and processes to shift the tone of voice and information hierarchy.","No Vulpi Studio, acreditamos que cada pixel é intencional. Web design vai além da estética: ele precisa conectar estrutura, conteúdo e tecnologia ao objetivo do negócio. Para a MS, nosso primeiro passo foi entender a fundo o DNA e os processos da empresa para mudar o tom de voz e a hierarquia da informação."],
+["The new ms.solutions balances usability, aesthetics, and performance. The digital product became clean, high-standard, and fully conversion-focused, with navigation that builds institutional trust from the very first seconds.","O novo ms.solutions equilibra usabilidade, estética e performance. O produto digital ficou limpo, de alto padrão e totalmente focado em conversão, com uma navegação que desperta confiança institucional desde os primeiros segundos."],
+["Now it is clear that MS does not just sell tests, but outsources the entire assessment process end-to-end with technology, making decision-making faster, more accurate, and easier to understand for HR.","Agora fica claro que a MS não apenas vende testes, mas terceiriza de ponta a ponta o processo de avaliação com tecnologia, deixando a tomada de decisão mais rápida, precisa e compreensível para o RH."],
+["Macle ERP was mainly used by footwear stores to manage operations such as sales, inventory, orders, and financial control. Because it is a system present in the business's daily routine, experience efficiency directly impacted team productivity and decision-making.","O ERP da Macle era utilizado principalmente por lojas de calçados para gestão de operações como vendas, estoque, pedidos e controle financeiro. Por se tratar de um sistema presente no dia a dia do negócio, a eficiência da experiência impactava diretamente a produtividade das equipes e a tomada de decisão."],
+["As the product grew, the interface began showing signs of excessive complexity, with unclear flows and an experience that required greater operational effort from users.","Com o crescimento do produto, a interface começou a apresentar sinais de complexidade excessiva, com fluxos pouco claros e uma experiência que exigia maior esforço operacional dos usuários."],
+["The challenge was to reduce system complexity without compromising its robustness, making the experience clearer, more efficient, and adapted to intensive daily use. It was necessary to streamline critical operational tasks such as inventory and sales management while improving information organization and flow predictability.","O desafio estava em reduzir a complexidade do sistema sem comprometer sua robustez, tornando a experiência mais clara, eficiente e adaptada à rotina de uso intensivo. Era necessário facilitar tarefas operacionais críticas, como gestão de estoque e vendas, ao mesmo tempo em que se melhorava a organização da informação e a previsibilidade dos fluxos."],
+["The strategy started from the hypothesis that a more structured experience, with better information hierarchy and more consistent flows, could reduce users' cognitive load and increase operational efficiency.","A estratégia partiu da hipótese de que uma experiência mais estruturada, com melhor hierarquia de informação e fluxos mais consistentes, poderia reduzir o esforço cognitivo dos usuários e aumentar a eficiência operacional."],
+["The proposal was to reorganize the system's foundation, prioritizing clarity, consistency, and speed of execution, treating the ERP not just as a set of features, but as a central work tool for stores' daily operations.","A proposta foi reorganizar a base do sistema, priorizando clareza, consistência e rapidez de execução, tratando o ERP não apenas como um conjunto de funcionalidades, mas como uma ferramenta de trabalho central para o dia a dia das lojas."],
+["Implementation focused on restructuring the system's core flows, emphasizing sales, inventory control, and navigation between modules. Interaction patterns, screen organization, and data presentation were revised to make the experience more predictable and easier to operate.","A implementação focou na reestruturação dos fluxos principais do sistema, com ênfase em vendas, controle de estoque e navegação entre módulos. Foram revisados padrões de interação, organização de telas e apresentação de dados, buscando tornar a experiência mais previsível e fácil de operar."],
+["The work also considered how frequently features were used, prioritizing quick access, fewer steps, and greater efficiency in the most recurring tasks.","O trabalho também considerou a frequência de uso das funcionalidades, priorizando acessos rápidos, redução de etapas e maior eficiência nas tarefas mais recorrentes."],
+["The redesign resulted in a more efficient, operation-oriented experience, with a projected 35% reduction in time to complete critical tasks, 29% less reliance on support for operational questions, and a 31% increase in perceived user productivity.","O redesenho resultou em uma experiência mais eficiente e orientada à operação, com projeção de 35% de redução no tempo de execução de tarefas críticas, 29% menos dependência de suporte para dúvidas operacionais e um aumento de 31% na produtividade percebida pelos usuários."],
+["Beyond operational gains, the project established a more consistent foundation for system evolution, making the ERP more scalable and aligned with stores' real needs.","Além dos ganhos operacionais, o projeto estabeleceu uma base mais consistente para evolução do sistema, tornando o ERP mais escalável e alinhado às necessidades reais das lojas."],
+["Macle had an ERP focused on business management and, within the platform's ecosystem, offered a website builder as an exclusive feature for subscribers. The tool's purpose was to allow customers to create and manage their own websites simply, integrating digital presence and operations in a single environment. More than a complementary feature, the builder worked as part of the product's value strategy.","A Macle possuía um ERP voltado para gestão empresarial e, dentro do ecossistema da plataforma, oferecia um construtor de sites como funcionalidade exclusiva para assinantes. A proposta da ferramenta era permitir que clientes criassem e gerenciassem seus próprios sites de forma simples, integrando presença digital e operação em um único ambiente. Mais do que um recurso complementar, o builder funcionava como parte da estratégia de valor do produto."],
+["Starting from the main friction points identified in the journey, the hypothesis was that a more intuitive experience, with simplified flows and clearer interactions, could reduce the builder's complexity and increase the tool's perceived value within the ERP.","Partindo dos principais pontos de fricção identificados na jornada, a hipótese foi que uma experiência mais intuitiva, com fluxos simplificados e maior clareza nas interações, poderia reduzir a complexidade de uso do construtor e ampliar o valor percebido da ferramenta dentro do ERP."],
+["The proposal was to treat the builder not just as a complementary feature, but as a more strategic experience capable of increasing user autonomy.","A proposta era tratar o construtor não apenas como um recurso complementar, mas como uma experiência mais estratégica, capaz de aumentar autonomia dos usuários."],
+["Implementation focused on evolving the most critical points of the creation journey, prioritizing improvements with the highest impact on usability and adoption. The solution was built progressively, balancing user needs, technical feasibility, and product goals.","A implementação focou em evoluir os pontos mais críticos da jornada de criação, priorizando melhorias com maior impacto para usabilidade e adoção. A solução foi construída de forma progressiva, equilibrando necessidades do usuário, viabilidade técnica e objetivos do produto."],
+["This process involved restructuring flows, refining interaction patterns, and building a more consistent experience, aiming to turn the builder into a more accessible, robust, and evolution-ready tool.","Esse processo envolveu reestruturar fluxos, refinar padrões de interação e construir uma experiência mais consistente, buscando transformar o builder em uma ferramenta mais acessível, robusta e preparada para evolução."],
+["The redesign generated measurable impacts on experience and tool adoption, contributing to a 32% reduction in technical support tickets related to the builder and a 41% increase in the number of websites published on the platform. In addition, the improved experience made the journey more efficient, with gains in user autonomy and greater feature usage.","O redesign gerou impactos mensuráveis na experiência e na adoção da ferramenta, contribuindo para uma redução de 32% nos chamados ao suporte técnico relacionados ao builder e um aumento de 41% no número de sites publicados na plataforma. Além disso, a evolução da experiência ajudou a tornar a jornada mais eficiente, com ganhos em autonomia dos usuários e maior uso do recurso."]
 ]
 ;
 
@@ -107,17 +149,18 @@ const PAIRS = [
     };
 
     // Collect translatable text nodes and data-text attributes (original content is Portuguese)
+    const norm = (s) => s.replace(/\s+/g, ' ').trim();
     const items = [];
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
         acceptNode: (n) => {
             const p = n.parentElement;
             if (!p || /^(SCRIPT|STYLE|CANVAS)$/i.test(p.tagName) || p.closest('svg')) return NodeFilter.FILTER_REJECT;
-            return toEN.has(n.nodeValue.trim()) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+            return toEN.has(norm(n.nodeValue)) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
         }
     });
     while (walker.nextNode()) {
-        const n = walker.currentNode, t = n.nodeValue.trim();
-        items.push({ set: (s) => { n.nodeValue = n.nodeValue.replace(n.nodeValue.trim(), s); }, pt: t, en: toEN.get(t) });
+        const n = walker.currentNode, t = norm(n.nodeValue);
+        items.push({ set: (s) => { n.nodeValue = s; }, pt: t, en: toEN.get(t) });
     }
     document.querySelectorAll('[data-text]').forEach((el) => {
         const t = el.getAttribute('data-text');

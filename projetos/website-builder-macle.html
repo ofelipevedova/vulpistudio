@@ -75,6 +75,10 @@
     <a href="../index.html#manifesto">Manifesto</a>
   </nav>
   <div class="site-header-actions">
+        <div class="lang-toggle" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
     <a href="#contact" class="site-btn site-btn-sm" data-open-contact><span class="btn-label"><span class="btn-text" data-text="Fale conosco">Fale conosco</span></span></a>
   </div>
 </header>
@@ -269,7 +273,7 @@
       <section class="case-cta section-space">
         <div class="cta-content reveal">
           <span class="cta-label">Quer desenvolver um projeto?</span>
-          <a href="../index.html#contact" class="cta-mail">hello@vulpistudio.com</a>
+          <a href="mailto:hello@vulpistudio.com" class="cta-mail" data-open-contact>hello@vulpistudio.com</a>
         </div>
       </section>
     </article>
@@ -397,6 +401,7 @@
     <p class="form-status" data-contact-status role="status" aria-live="polite"></p>
   </form>
 </aside>
+<script src="../js/i18n.js"></script>
 <script src="../js/contact-drawer.js"></script>
 </body>
 </html>
