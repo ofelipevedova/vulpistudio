@@ -172,19 +172,29 @@ const PAIRS = [
     });
 
     const buttons = document.querySelectorAll('.lang-toggle [data-lang]');
+    const isHome = document.body.querySelector('.hero') !== null;
+    let currentLang = 'pt';
 
     function apply(lang) {
+        if (lang !== 'en' && lang !== 'pt') lang = 'pt';
+        currentLang = lang;
         items.forEach((it) => it.set(lang === 'en' ? it.en : it.pt));
         document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
-        document.title = META[lang].title;
-        document.querySelector('meta[name="description"]')?.setAttribute('content', META[lang].desc);
+        if (isHome) {
+            document.title = META[lang].title;
+            document.querySelector('meta[name="description"]')?.setAttribute('content', META[lang].desc);
+        }
         buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
         try { localStorage.setItem('lang', lang); } catch (e) {}
     }
 
-    buttons.forEach((b) => b.addEventListener('click', () => apply(b.dataset.lang)));
+    buttons.forEach((b) => b.addEventListener('click', () => {
+        if (b.dataset.lang === currentLang) return;
+        apply(b.dataset.lang);
+    }));
 
     let saved = 'pt';
     try { saved = localStorage.getItem('lang') || 'pt'; } catch (e) {}
     if (saved === 'en') apply('en');
+    else buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === 'pt')));
 })();

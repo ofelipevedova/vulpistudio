@@ -100,11 +100,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (breadcrumbTargets.length || headingTargets.length) {
             breadcrumbTargets.forEach((element) => {
-                element.textContent = caseBreadcrumb;
+                if (!element.textContent.trim()) element.textContent = caseBreadcrumb;
             });
 
             headingTargets.forEach((element) => {
-                element.textContent = caseHeading;
+                if (!element.textContent.trim()) element.textContent = caseHeading;
             });
         } else {
             legacyCaseTargets.forEach((element) => {
